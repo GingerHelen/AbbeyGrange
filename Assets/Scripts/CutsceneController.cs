@@ -48,6 +48,6 @@ public class CutsceneController : MonoBehaviour
 
     void LoadGameScene()
     {
-        SceneManager.LoadScene("Game");
+        SceneManager.LoadScene("Location1");
     }
 }
